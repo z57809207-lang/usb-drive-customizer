@@ -2,6 +2,10 @@
 
 在 Windows 资源管理器中，为 U 盘和 USB 移动硬盘设置自定义图标与卷标。
 
+**[下载 Windows x64 安装包（v1.0.0 · EXE）](https://github.com/z57809207-lang/usb-drive-customizer/releases/download/v1.0.0/USBDriveCustomizer_Setup_1.0.0.exe)**
+
+下载完成后，双击 `USBDriveCustomizer_Setup_1.0.0.exe`，按向导完成安装。
+
 ## 自定义图标和名称
 
 1. 插入设备并启动程序。工具枚举已挂载的盘符，按可移动设备属性和 USB 总线类型识别目标，因此也能识别部分报告为固定磁盘的外接 SSD。操作前请核对盘符。
